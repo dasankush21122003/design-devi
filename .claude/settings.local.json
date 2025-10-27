@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "intern-one",
+    "iceberg-mcp"
+  ]
+}

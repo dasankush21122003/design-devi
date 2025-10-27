@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="face-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffeaa7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fdcb6e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="100" fill="url(#bg-gradient)"/>
+
+  <!-- Crown/Halo -->
+  <g transform="translate(100, 40)">
+    <circle cx="0" cy="0" r="35" fill="gold" opacity="0.3"/>
+    <path d="M -25,-5 L -15,-20 L -5,-5 L 5,-20 L 15,-5 L 25,-20 L 25,0 L -25,0 Z" fill="gold" stroke="#f39c12" stroke-width="2"/>
+    <circle cx="-15" cy="-20" r="4" fill="#e74c3c"/>
+    <circle cx="5" cy="-20" r="4" fill="#e74c3c"/>
+    <circle cx="25" cy="-20" r="4" fill="#e74c3c"/>
+  </g>
+
+  <!-- Face -->
+  <circle cx="100" cy="95" r="35" fill="url(#face-gradient)"/>
+
+  <!-- Bindi (Third Eye) -->
+  <circle cx="100" cy="80" r="4" fill="#e74c3c"/>
+  <circle cx="100" cy="80" r="2" fill="#c0392b"/>
+
+  <!-- Eyes -->
+  <g>
+    <ellipse cx="90" cy="92" rx="3" ry="5" fill="#2c3e50"/>
+    <ellipse cx="110" cy="92" rx="3" ry="5" fill="#2c3e50"/>
+    <path d="M 85,87 Q 90,85 95,87" stroke="#2c3e50" stroke-width="1.5" fill="none"/>
+    <path d="M 105,87 Q 110,85 115,87" stroke="#2c3e50" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Smile -->
+  <path d="M 90,105 Q 100,110 110,105" stroke="#c0392b" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Hair -->
+  <g>
+    <path d="M 70,70 Q 65,85 70,100" fill="#2c3e50"/>
+    <path d="M 130,70 Q 135,85 130,100" fill="#2c3e50"/>
+    <ellipse cx="100" cy="65" rx="38" ry="25" fill="#2c3e50"/>
+  </g>
+
+  <!-- Jewelry/Necklace -->
+  <g transform="translate(100, 125)">
+    <ellipse cx="0" cy="0" rx="25" ry="8" fill="none" stroke="gold" stroke-width="3"/>
+    <circle cx="0" cy="0" r="5" fill="#e74c3c"/>
+  </g>
+
+  <!-- Body/Clothing -->
+  <g>
+    <path d="M 70,130 L 100,180 L 130,130 Z" fill="#9b59b6"/>
+    <path d="M 75,135 L 100,175 L 125,135" fill="#8e44ad" opacity="0.7"/>
+  </g>
+
+  <!-- Decorative Elements -->
+  <g opacity="0.6">
+    <circle cx="30" cy="50" r="3" fill="white"/>
+    <circle cx="170" cy="50" r="3" fill="white"/>
+    <circle cx="40" cy="150" r="2" fill="white"/>
+    <circle cx="160" cy="150" r="2" fill="white"/>
+  </g>
+
+  <!-- Om Symbol (ॐ) -->
+  <g transform="translate(100, 160)" opacity="0.8">
+    <text font-family="serif" font-size="20" fill="gold" text-anchor="middle">ॐ</text>
+  </g>
+</svg>

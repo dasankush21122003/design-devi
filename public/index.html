@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Devi - Your Divine Design Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="avatar-container">
+          <img src="images/devi-avatar.svg" alt="Design Devi Avatar" class="avatar" id="deviAvatar">
+        </div>
+        <div class="header-text">
+          <h1 class="title">Design Devi</h1>
+          <p class="subtitle">Divine Wisdom for Design Seekers</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Chat Container -->
+    <div class="chat-container" id="chatContainer">
+      <div class="welcome-message">
+        <div class="devi-message">
+          <p>🕉️ Greetings, seeker of beauty and craft.</p>
+          <p>I am <strong>Design Devi</strong>, guardian of the sacred principles of UI/UX, branding, color alchemy, and the mystic arts of typography.</p>
+          <p>Ask me your questions about design, and I shall illuminate your path with divine wisdom.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-container">
+      <div class="input-wrapper">
+        <textarea
+          id="userInput"
+          class="user-input"
+          placeholder="Ask Design Devi about UI/UX, branding, colors, typography..."
+          rows="1"
+        ></textarea>
+        <button id="sendBtn" class="send-btn" aria-label="Send message">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </div>
+      <p class="hint">Press Enter to send (Shift+Enter for new line)</p>
+    </div>
+  </div>
+
+  <!-- Loading Indicator -->
+  <template id="loadingTemplate">
+    <div class="message assistant loading">
+      <div class="message-avatar">
+        <img src="images/devi-avatar.svg" alt="Design Devi">
+      </div>
+      <div class="message-content">
+        <div class="typing-indicator">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
